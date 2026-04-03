@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File d'attente - Nexto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Nexto</div>
+            <a href="index.html" class="back-link">Retour à l'accueil</a>
+        </nav>
+    </header>
+
+    <main class="waiting-list">
+        <h1>File d'attente</h1>
+
+        <div class="estimated-time">
+            <p>Temps estimé d'attente: <span id="estimated-time">15 min</span></p>
+        </div>
+
+        <table class="queue-table">
+            <thead>
+                <tr>
+                    <th>Numéro</th>
+                    <th>Service</th>
+                    <th>Statut</th>
+                </tr>
+            </thead>
+            <tbody id="queue-body">
+                <!-- Tickets will be populated here -->
+            </tbody>
+        </table>
+
+        <button id="refresh-btn" class="btn-secondary">Actualiser</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

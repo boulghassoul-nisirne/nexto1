@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Nexto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Nexto</div>
+            <h1>Admin Panel</h1>
+        </nav>
+    </header>
+
+    <main class="admin-panel">
+        <div class="current-ticket-info">
+            <h2>Ticket actuel</h2>
+            <p>Numéro: <span id="current-ticket-number">--</span></p>
+            <p>Guichet: <span id="current-counter">1</span></p>
+            <p>Service: <span id="current-service">--</span></p>
+        </div>
+
+        <div class="admin-actions">
+            <button id="call-next-btn" class="btn-primary">Appeler suivant</button>
+            <button id="cancel-ticket-btn" class="btn-danger">Annuler ticket</button>
+            <button id="reset-btn" class="btn-warning">Réinitialiser</button>
+        </div>
+
+        <div class="pending-tickets">
+            <h3>Tickets en attente</h3>
+            <ul id="pending-list">
+                <!-- Pending tickets -->
+            </ul>
+        </div>
+
+        <div class="completed-tickets">
+            <h3>Historique des tickets terminés</h3>
+            <ul id="completed-list">
+                <!-- Completed tickets -->
+            </ul>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

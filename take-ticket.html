@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prendre un ticket - Nexto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Nexto</div>
+            <a href="index.html" class="back-link">Retour à l'accueil</a>
+        </nav>
+    </header>
+
+    <main class="take-ticket">
+        <h1>Bienvenue sur Nexto</h1>
+        <p>Prenez un ticket pour votre service administratif</p>
+
+        <div class="services">
+            <button class="service-btn" data-service="Carte d'identité / Passeport">
+                <h3>Carte d'identité / Passeport</h3>
+            </button>
+            <button class="service-btn" data-service="Permis de conduire">
+                <h3>Permis de conduire</h3>
+            </button>
+            <button class="service-btn" data-service="Certificat de résidence">
+                <h3>Certificat de résidence</h3>
+            </button>
+            <button class="service-btn" data-service="Impôts / Taxes">
+                <h3>Impôts / Taxes</h3>
+            </button>
+        </div>
+
+        <button id="take-ticket-btn" class="btn-primary" disabled>Prendre un ticket</button>
+        <p class="info">Veuillez patienter après avoir pris votre ticket</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
